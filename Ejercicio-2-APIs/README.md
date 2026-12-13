@@ -126,3 +126,6 @@ Las validaciones se realizan directamente sobre los servicios REST de Demoblaze,
 **Proyecto:** Automatización de pruebas API - Demoblaze  
 **Framework:** Karate 1.4.1  
 **Lenguaje:** Java 17
+
+### 8. AUTOR
+Kevin Maldonado
