@@ -127,5 +127,5 @@ Las validaciones se realizan directamente sobre los servicios REST de Demoblaze,
 **Framework:** Karate 1.4.1  
 **Lenguaje:** Java 17
 
-### 8. AUTOR
+### 9. AUTOR
 Kevin Maldonado
