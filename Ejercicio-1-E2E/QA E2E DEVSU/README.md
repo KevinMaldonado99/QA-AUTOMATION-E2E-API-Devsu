@@ -23,34 +23,11 @@ La automatización está desarrollada utilizando el patrón Screenplay con Seren
 - JUnit 4
 - Mozilla Firefox
 
-### 3. Estructura del proyecto
-
-```text
-QA E2E DEVSU/
-│
-├── src/
-│   └── test/
-│       ├── java/
-│       │   ├── pasosdefinitions/
-│       │   ├── runners/
-│       │   ├── tareas/
-│       │   └── ui/
-│       │
-│       └── resources/
-│           └── features/
-│               ├── Acompra.feature
-│               ├── validacion_Form.feature
-│               └── carrito_Vacio.feature
-│
-├── pom.xml
-└── serenity.properties
-```
-
-### 4. Escenarios automatizados
+### 3. Escenarios automatizados
 
 Se implementaron tres escenarios funcionales utilizando Gherkin y Cucumber. El primero corresponde al flujo principal solicitado en el ejercicio y los otros dos fueron incorporados como pruebas complementarias de validación.
 
-**4.1. Escenario principal: Compra exitosa de dos productos**
+**3.1. Escenario principal: Compra exitosa de dos productos**
 
 Archivo: `Acompra.feature`
 
@@ -65,7 +42,7 @@ Validaciones realizadas:
 - Finalizar la compra.
 - Verificar el mensaje y los detalles de confirmación de la compra.
 
-**4.2. Escenario adicional: Validación de campos obligatorios**
+**3.2. Escenario adicional: Validación de campos obligatorios**
 
 Archivo: B`validacion_Form.feature`
 
@@ -80,7 +57,7 @@ Validaciones realizadas:
 - Intentar realizar la compra.
 - Verificar que el sistema impida la operación y muestre el mensaje de validación correspondiente.
 
-**4.3. Escenario adicional: Comportamiento de compra con carrito vacío**
+**3.3. Escenario adicional: Comportamiento de compra con carrito vacío**
 
 Archivo: `carrito_Vacio.feature`
 
@@ -95,7 +72,7 @@ Validaciones realizadas:
 
 **Hallazgo:** durante la validación se observó que Demoblaze permite abrir el formulario de compra incluso cuando el carrito está vacío. Este comportamiento se documenta como un posible defecto funcional, sujeto a los requisitos esperados del sistema.
 
-### 5. Requisitos previos
+### 4. Requisitos previos
 
 Para ejecutar el proyecto se requiere:
 
@@ -111,7 +88,7 @@ java -version
 mvn -version
 ```
 
-### 6. Instrucciones de ejecución
+### 5. Instrucciones de ejecución
 
 **Paso 1. Clonar el repositorio**
 
@@ -166,7 +143,7 @@ Guardar los cambios y ejecutar nuevamente:
 mvn clean verify
 ```
 
-### 7. Reportes generados
+### 6. Reportes generados
 
 Después de la ejecución se generan los siguientes reportes:
 
@@ -192,6 +169,6 @@ Presenta los resultados de los escenarios ejecutados.
 
 Para visualizar los reportes, abrir los archivos HTML desde un navegador.
 
-### 8. Autor
+### 7. Autor
 
 **Kevin Maldonado**
