@@ -29,26 +29,8 @@ URL base:
 
 https://api.demoblaze.com
 
-### 4. ESTRUCTURA DEL PROYECTO
 
-Ejercicio-2-APIs/
-
-- src/
-  - test/
-    - java/
-      - runners/
-        - TestRunner.java
-    - resources/
-      - features/
-        - signup.feature
-        - login.feature
-      - data/
-- pom.xml
-- .gitignore
-- README.txt
-- CONCLUSIONES.txt
-
-### 5. CASOS DE PRUEBA IMPLEMENTADOS
+### 4. CASOS DE PRUEBA IMPLEMENTADOS
 
 Se implementaron cuatro escenarios de prueba:
 
@@ -80,7 +62,7 @@ Se implementaron cuatro escenarios de prueba:
 - Se envía una solicitud POST al endpoint /login.
 - Se verifica el mensaje de respuesta: "Wrong password."
 
-### 6. CONFIGURACIÓN Y EJECUCIÓN
+### 5. CONFIGURACIÓN Y EJECUCIÓN
 
 **Requisitos previos:**
 
@@ -100,7 +82,7 @@ mvn clean test
 
 **Paso 5.** Esperar a que finalice la ejecución de los escenarios y verificar los resultados en la terminal.
 
-### 7. RESULTADOS DE EJECUCIÓN
+### 6. RESULTADOS DE EJECUCIÓN
 
 Durante la ejecución se muestran:
 
@@ -119,7 +101,7 @@ Resultado de la última ejecución:
 - Errores: 0
 - Estado de ejecución: BUILD SUCCESS
 
-### 8. REPORTE DE PRUEBAS
+### 7. REPORTE DE PRUEBAS
 
 Karate genera automáticamente los reportes HTML después de ejecutar las pruebas.
 
@@ -131,7 +113,7 @@ También se generan reportes individuales por archivo Feature dentro de la carpe
 
 Para visualizar los resultados, abrir el archivo karate-summary.html en un navegador web.
 
-### 9. OBSERVACIONES
+### 8. OBSERVACIONES
 
 Los usuarios se generan dinámicamente mediante System.currentTimeMillis(), evitando conflictos con registros realizados en ejecuciones anteriores.
 
