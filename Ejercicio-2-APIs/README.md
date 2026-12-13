@@ -1,5 +1,5 @@
-# EJERCICIO 2 – AUTOMATIZACIÓN DE PRUEBAS API
-## Demoblaze – Signup y Login
+# EJERCICIO 2 - AUTOMATIZACIÓN DE PRUEBAS API
+## Demoblaze - Signup y Login
 
 ### 1. DESCRIPCIÓN DEL PROYECTO
 
@@ -141,6 +141,6 @@ Las validaciones se realizan directamente sobre los servicios REST de Demoblaze,
 
 ---
 
-**Proyecto:** Automatización de pruebas API – Demoblaze  
+**Proyecto:** Automatización de pruebas API - Demoblaze  
 **Framework:** Karate 1.4.1  
 **Lenguaje:** Java 17

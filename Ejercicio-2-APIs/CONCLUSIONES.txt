@@ -1,5 +1,5 @@
 # CONCLUSIONES
-## Ejercicio 2 – Automatización de pruebas API con Karate
+## Ejercicio 2 - Automatización de pruebas API con Karate
 
 Durante el desarrollo de este ejercicio implementé pruebas automatizadas para los servicios de registro (Signup) e inicio de sesión (Login) de la API de Demoblaze, utilizando el framework Karate integrado con Maven y Java 17.
 
